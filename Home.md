@@ -13,7 +13,7 @@ Supported databases are MySQL, MariaDB and PostgreSQL.
 
 ## Setup
 
-### Database conmfiguration
+### Database configuration
 
 Configure the database settings in SchematicBrushDatabase/config.yml
 ```yaml
